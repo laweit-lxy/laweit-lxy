@@ -1,4 +1,4 @@
-### Hi, I'm Xuanyu Lu (UmiriYahata)
+### Hi, I'm umiriupsee
 
 M.S. student in **Optical Engineering** at USTC.
 I am interested in bringing machine learning and deep learning into optical engineering, from optical design to computational imaging.
