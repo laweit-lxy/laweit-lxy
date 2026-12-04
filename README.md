@@ -3,8 +3,6 @@
 M.S. student in **Optical Engineering** at USTC.
 I am interested in bringing machine learning and deep learning into optical engineering, from optical design to computational imaging.
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--3586--6864-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-3586-6864)
-
 #### Research interests
 - Deep learning for optical design: differentiable ray tracing and inverse design of lenses and spectrometers
 - Computational imaging: neural-network-based image and spectral reconstruction
@@ -20,4 +18,4 @@ Zemax OpticStudio · Optiland · RayOptics · PyTorch · Python (NumPy, SciPy, M
 <img src="https://raw.githubusercontent.com/laweit-lxy/diffoptics-lens/main/figures/ray_layout.png" width="700" alt="Optimized cemented doublet, d-line ray paths">
 
 #### Contact
-Open an issue on any of my repositories, or reach me through ORCID.
+Open an issue on any of my repositories.
